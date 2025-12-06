@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'BabasNeue-Regular';
+  src: url("../fonts/BebasNeue-Regular.ttf") format('TrueType');
+}
+
+@font-face {
+  font-family: 'Roboto-Regular';
+  src: url("../fonts/Roboto-Regular.ttf") format('TrueType');
+}
+
+@theme {
+  --color-orange-background: #BF6734;
+  --font-bebas-neue: "BabasNeue-Regular";
+  --font-roboto: "Roboto-Regular";
+}
+
+.main{
+    background: -moz-linear-gradient(top, #bf6734 50%, black 50%);
+    background: linear-gradient(top, #bf6734 50%, black 50%);
+}
